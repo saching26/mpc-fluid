@@ -1,0 +1,5 @@
+nvcc -o clean_mark1_copy clean_mark1_copy.cu
+./clean_mark1_copy
+
+source ~/myenv/bin/activate
+python my_plot.py

@@ -1,0 +1,2 @@
+g++ mark1.cpp -o mpc_sim -lGLEW -lglfw -lGL -ldl -lpthread
+./mpc_sim
